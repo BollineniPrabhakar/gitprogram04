@@ -1,3 +1,3 @@
 # gitprogram04
 cloning
-Today is GitLab internals
+Today is GitLab internal
